@@ -47,28 +47,73 @@ cast code [smart_contract_address] --rpc-url https://testnet-rpc.monad.xyz
 | ERC-4337 SenderCreator v0.6 | 0x7fc98430eAEdbb6070B35B39D798725049088348 |
 | ERC-4337 EntryPoint v0.7 | 0x0000000071727De22E5E9d8BAf0edAc6f37da032 |
 | ERC-4337 SenderCreator v0.7 | 0xEFC2c1444eBCC4Db75e7613d20C6a62fF67A167C |
+| ERC-4337 EntryPoint v0.8 | 0x4337084d9e255fF0702461CF8895cE9E3b5Ff108 |
+| ERC-4337 SenderCreator v0.8 | 0x449ED7C3e6Fee6a97311d4b55475DF59C44AdD33 |
+| ERC-4337 EntryPoint v0.9 | 0x433709009B8330FDa32311DF1C2AFA402eD8D009 |
+| ERC-4337 SenderCreator v0.9 | 0x0A630a99Df908A81115A3022927Be82f9299987e |
 | ERC-6492 UniversalSigValidator | 0xdAcD51A54883eb67D95FAEb2BBfdC4a9a6BD2a3B |
-| Foundry Deterministic Deployer | 0x4e59b44847b379578588920ca78fbf26c0b4956c |
+| EIP-7997 Deterministic Factory (Foundry deployer) | 0x4e59b44847b379578588920ca78fbf26c0b4956c |
 | Multicall3 | 0xcA11bde05977b3631167028862bE2a173976CA11 |
-| MultiSend | 0x998739BFdAAdde7C933B942a68053933098f9EDa |
-| MultiSendCallOnly | 0xA1dabEF33b3B82c7814B6D82A79e50F4AC44102B |
+| MultiSend (Safe v1.3.0) | 0x998739BFdAAdde7C933B942a68053933098f9EDa |
+| MultiSendCallOnly (Safe v1.3.0) | 0xA1dabEF33b3B82c7814B6D82A79e50F4AC44102B |
 | Permit2 | 0x000000000022d473030f116ddee9f6b43ac78ba3 |
-| Safe | 0x69f4D1788e39c87893C980c06EdF4b7f686e2938 |
-| SafeL2 | 0xfb1bffC9d739B8D520DaF37dF666da4C687191EA |
+| Safe (v1.3.0) | 0x69f4D1788e39c87893C980c06EdF4b7f686e2938 |
+| SafeL2 (v1.3.0) | 0xfb1bffC9d739B8D520DaF37dF666da4C687191EA |
 | SafeSingletonFactory | 0x914d7Fec6aaC8cd542e72Bca78B30650d45643d7 |
 | SimpleAccount | 0x68641DE71cfEa5a5d0D29712449Ee254bb1400C2 |
 | Simple7702Account | 0xe6Cae83BdE06E4c305530e199D7217f42808555B |
 | Sub Zero VanityMarket | 0x000000000000b361194cfe6312EE3210d53C15AA |
+| x402 ExactPermit2Proxy | 0x402085c248EeA27D92E8b30b2C58ed07f9E20001 |
+| x402 UptoPermit2Proxy | 0x4020A4f3b7b90ccA423B9fabCc0CE57C6C240002 |
 | Zoltu Deterministic Deployment Proxy | 0x7A0D94F55792C434d74a40883C6ed8545E406D12 |
 
 
+## 规范合约（Monad 测试网）
+
+⚠️ **Wrapped MON 和 Safe 合约在测试网上的地址与主网不同。** 切勿复用主网地址。测试网已于 2025-12-16 从创世区块重置，对该日期之前的任何测试网地址请先运行 `cast code` 验证。上方仅限主网的条目（Create2Deployer、ERC-2470、SenderCreator、SimpleAccount、Simple7702Account、Sub Zero、Zoltu）未在测试网列出，在测试网使用前请用 `cast code` 验证。
+
+来源：https://docs.monad.xyz/developer-essentials/testnet
+
+| Name | Address |
+|------|---------|
+| Wrapped MON | 0xFb8bf4c1CC7a94c73D209a149eA2AbEa852BC541 |
+| CreateX | 0xba5Ed099633D3B313e4D5F7bdc1305d3c28ba5Ed |
+| EIP-7997 Deterministic Factory (Foundry deployer) | 0x4e59b44847b379578588920ca78fbf26c0b4956c |
+| ERC-6492 UniversalSigValidator | 0xdAcD51A54883eb67D95FAEb2BBfdC4a9a6BD2a3B |
+| ERC-4337 EntryPoint v0.6 | 0x5FF137D4b0FDCD49DcA30c7CF57E578a026d2789 |
+| ERC-4337 EntryPoint v0.7 | 0x0000000071727De22E5E9d8BAf0edAc6f37da032 |
+| ERC-4337 EntryPoint v0.8 | 0x4337084d9e255fF0702461CF8895cE9E3b5Ff108 |
+| ERC-4337 EntryPoint v0.9 | 0x433709009B8330FDa32311DF1C2AFA402eD8D009 |
+| Multicall3 | 0xcA11bde05977b3631167028862bE2a173976CA11 |
+| Permit2 | 0x000000000022d473030f116ddee9f6b43ac78ba3 |
+| SafeSingletonFactory | 0x914d7Fec6aaC8cd542e72Bca78B30650d45643d7 |
+| x402 ExactPermit2Proxy | 0x402085c248EeA27D92E8b30b2C58ed07f9E20001 |
+| x402 UptoPermit2Proxy | 0x4020A4f3b7b90ccA423B9fabCc0CE57C6C240002 |
+
+### Safe v1.4.1（Monad 测试网）
+
+| Name | Address |
+|------|---------|
+| Safe | 0x41675C099F32341bf84BFc5382aF534df5C7461a |
+| SafeL2 | 0x29fcB43b46531BcA003ddC8FCB67FFE91900C762 |
+| SafeProxyFactory | 0x4e1DCf7AD4e460CfD30791CCC4F9c8a4f820ec67 |
+| MultiSend | 0x38869bf66a61cF6bDB996A6aE40D5853Fd43B526 |
+| MultiSendCallOnly | 0x9641d764fc13c8B624c04430C7356C1C7C8102e2 |
+| CompatibilityFallbackHandler | 0xfd0732Dc9E303f09fCEf3a7388Ad10A83459Ec99 |
+| SignMessageLib | 0xd53cd0aB83D845Ac265BE939c57F53AD838012c9 |
+| CreateCall | 0x9b35Af71d77eaf8d7e40252370304687390A1A52 |
+| SimulateTxAccessor | 0x3d4BA2E0884aa488718476ca2FB8Efc291A46199 |
+
 ## AI 与代理标准
 
-### ERC-8004（Monad 主网和测试网地址相同）
-| 合约 | 地址 |
-|----------|---------|
-| IdentityRegistry | 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432 |
-| ReputationRegistry | 0x8004BAa17C55a88189AE136b182e5fdA19dE9b63 |
+### ERC-8004（主网和测试网地址**不同**）
+
+来源：https://github.com/erc-8004/erc-8004-contracts。ValidationRegistry 尚未部署。
+
+| 合约 | 主网 | 测试网 |
+|----------|---------|---------|
+| IdentityRegistry | 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432 | 0x8004A818BFB912233c491871b3d84c89A494BD9e |
+| ReputationRegistry | 0x8004BAa17C55a88189AE136b182e5fdA19dE9b63 | 0x8004B663056A597Dffe9eCcC1965A193B7388713 |
 
 ## 桥接资产 — 美元相关（Monad 主网）
 

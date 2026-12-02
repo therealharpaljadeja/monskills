@@ -19,10 +19,10 @@ Monad is Ethereum-compatible but its architecture introduces behaviors that deve
 
 ## Quick Summary
 
-- **Async execution:** Consensus and execution are decoupled. 3-block delayed state view. Newly funded accounts need ~1.2s before sending txs.
+- **Async execution:** Consensus and execution are decoupled. 3-block delayed state view. Newly funded accounts need ~0.9s before sending txs.
 - **Parallel execution:** Optimistic concurrency — identical results to Ethereum. No contract changes needed.
-- **Block states:** Proposed → Voted → Finalized → Verified. Maps to `latest` / `safe` / `finalized`.
-- **Reserve balance:** 10 MON floor per EOA. Low-balance accounts limited to 1 tx per ~1.2s.
+- **Block states:** Proposed → Voted → Finalized → Verified. Maps to `latest` / `safe` / `finalized`; `latest` is speculative (Proposed), so settle on `finalized`.
+- **Reserve balance:** 10 MON floor per EOA. Inflight txs from the last 3 blocks share a gas budget of min(10 MON, balance); only one below-reserve (emptying) tx per 3 blocks. Violating txs are included, revert and still pay gas.
 - **EIP-7702:** EOAs delegate to contracts for smart wallet features. 10 MON floor applies. No CREATE/CREATE2 in delegated context.
 - **Real-time data:** 3 sources — Geth-compatible WS, Monad extended WS, Execution Events SDK. Most apps use source 1.
 - **Execution events:** Consensus events track block state transitions. Execution events are speculative EVM traces.

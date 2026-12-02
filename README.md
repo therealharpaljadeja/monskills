@@ -11,10 +11,13 @@ Knowledge skills for AI agents building on Monad. Each skill is a standalone mar
 | [monskill](skills/monskill/SKILL.md) | Routing skill — start here; guides the agent to the right topic skill |
 | [scaffold](skills/scaffold/SKILL.md) | End-to-end guide from idea to production |
 | [why-monad](skills/why-monad/SKILL.md) | Why every blockchain app should be built on Monad |
-| [addresses](skills/addresses/SKILL.md) | Smart contract addresses for Monad mainnet/testnet |
-| [wallet](skills/wallet/SKILL.md) | Agent wallet management and Safe multisig |
-| [wallet-integration](skills/wallet-integration/SKILL.md) | Wallet + auth for Next.js / Expo on Monad using Para — embedded MPC wallets with email / passkey / social login, plus external-wallet connect (`@getpara/cli`) |
+| [concepts](skills/concepts/SKILL.md) | Monad-specific behavior: async/parallel execution, block states, reserve balance, EIP-7702, real-time data |
+| [addresses](skills/addresses/SKILL.md) | Canonical contract and token addresses for Monad mainnet and testnet |
+| [gas](skills/gas/SKILL.md) | Gas on Monad: charged on gas limit, base fee controller, page-based storage pricing, opcode and precompile repricing |
+| [wallet](skills/wallet/SKILL.md) | Agent wallet via Alchemy Agent Wallet sessions; send MON, call contracts, deploy via CREATE2 (CreateX) |
+| [wallet-integration](skills/wallet-integration/SKILL.md) | Wallet + auth for Next.js / Vite on Monad using Para — embedded MPC wallets with email / passkey / social login, plus external-wallet connect (`@getpara/cli`) |
 | [indexer](skills/indexer/SKILL.md) | Index onchain events for activity feeds, leaderboards, history, and analytics (HyperIndex on Envio Cloud) |
+| [tooling-and-infra](skills/tooling-and-infra/SKILL.md) | Check which RPC, explorer, oracle, bridge, indexer, wallet and other providers support Monad |
 
 ## Architecture
 
